@@ -1,0 +1,7 @@
+Nombre del script ejecutado: 02-blast.sbatch
+Comando utilizado para enviarlo a la cola: sbatch --parsable 02-blast.sbatch
+Identificador del trabajo: JobID=3 JoBName=blast
+Salida al consultar el estado del trabajo: Completed
+Contenido de la salida generada por el trabajo: 
+consulta_docente        referencia_objetivo     100.000 180     1.24e-93        325
+consulta_docente        referencia_objetivo     100.000 12      0.020   22.9
